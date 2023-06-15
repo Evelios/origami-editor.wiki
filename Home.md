@@ -14,8 +14,19 @@ The fold specification provides a common serialization and deserialization forma
 # Origami Crease Patterns
 
 This data structure uses the same basic data information as above and is all contained in the same data structure called the **Graph**
-* Graph
+* **Graph**
   * Edges
   * Vertices
   * Faces
 
+This origami editor tries to provide an easy way to create a crease pattern. Luckily origami often follows predictable folding patterns when folding by reference. These basic folding patterns broken down to a nitty gritty level come to us in the form of the [Origami Axioms](https://en.wikipedia.org/wiki/Huzita%E2%80%93Hatori_axioms). Using these axioms, we can help the user work out where they want to fold by having them select the reference points and creases that are used in the operation. From these references in the graph, we can look through the axioms to determine where we can fold the paper using those operations.
+
+The main workflow is then as follows
+1. Select all your reference elements (vertices and edges)
+2. Program shows you possible folds created from those elements
+3. Select the new crease to put into the fold diagram
+  * Clip the line down or select only partial segment
+
+# Gui Operation
+
+How this works
