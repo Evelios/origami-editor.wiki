@@ -11,4 +11,11 @@ The main input type is the FOLD file type developed by Erick Demaine for use of 
 
 The fold specification provides a common serialization and deserialization format which has become the standard mode of encoding of origami documents. This is great for serialization and deserialization, but since the specification of the fold format is so broad, it makes it cumbersome to use as is within this program. The manipulation of the program is instead handled by it's own origami format.
 
-# Origami Crease Patterns 
+# Origami Crease Patterns
+
+This data structure uses the same basic data information as above and is all contained in the same data structure called the **Graph**
+* Graph
+  * Edges
+  * Vertices
+  * Faces
+
