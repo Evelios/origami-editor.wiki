@@ -15,16 +15,16 @@ Each solution contains several bits of information that help provide the user wi
 The process in a more summarized for is as follows
 
 1. Initialization
-  1. Create a blank page
-  2. Perform all folds of depth 1
-  3. On each of the children run all the axioms again
-    * Repeat until the desired depth is reached
+    1. Create a blank page
+    2. Perform all folds of depth 1
+    3. On each of the children run all the axioms again
+        * Repeat until the desired depth is reached
 2. Querying
-  1. Search through the tree analyzing each of the crease patterns created
-  2. Find the closest point in the crease pattern to the desired position
-  3. Cull any results under the desired error margin
-  4. Sort the results by the most helpful (small error and least number of folds)
+    1. Search through the tree analyzing each of the crease patterns created
+    2. Find the closest point in the crease pattern to the desired position
+    3. Cull any results under the desired error margin
+    4. Sort the results by the most helpful (small error and least number of folds)
 3. Display
-  1. Show the final crease pattern with the person's solution
-  2. Provide the user with the opportunity to view other solutions
-  3. For each solution, allow the user to walk through each of the fold steps
+    1. Show the final crease pattern with the person's solution
+    2. Provide the user with the opportunity to view other solutions
+    3. For each solution, allow the user to walk through each of the fold steps
