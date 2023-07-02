@@ -29,4 +29,4 @@ The main workflow is then as follows
 
 # Gui Operation
 
-* Axiom 1: ![](../../Assets/Icons/Axiom_1.png)
+* Axiom 1: ![](../Assets/Icons/Axiom_1.png)
