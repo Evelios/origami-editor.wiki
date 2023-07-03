@@ -27,9 +27,9 @@ the desired point. Different fold sequences may have more or less overlap with y
 some of the initial sequences and shorten the length of your pattern. Sometimes you may need much more accuracy for
 your reference vertex. In that case, you may wish choose to pick a fold sequence that is a bit longer but more precise.
 
-![Reference Finder Application Preview](/Images/Reference%20Finder.png)
+![Reference Finder Application Preview](/Images/Reference_Finder.png)
 
 The reference finder provides you with all the steps that you need to fold to the reference finder. It gives you a
 step by step visualization of what it takes to find the reference point.
 
-![Showing Reference Finder Fold Sequence](/Images/Reference%20Finder%20Steps.gif)
+![Showing Reference Finder Fold Sequence](/Images/Reference_Finder_Steps.gif)
