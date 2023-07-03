@@ -27,9 +27,9 @@ the desired point. Different fold sequences may have more or less overlap with y
 some of the initial sequences and shorten the length of your pattern. Sometimes you may need much more accuracy for
 your reference vertex. In that case, you may wish choose to pick a fold sequence that is a bit longer but more precise.
 
-![Reference Finder Application Preview](/Images/Reference_Finder.png)
+![Reference_Finder](https://github.com/Evelios/origami-editor/assets/12739352/eecafb8f-40d2-4d35-bb3a-fe8e548bbd9e)
 
 The reference finder provides you with all the steps that you need to fold to the reference finder. It gives you a
 step by step visualization of what it takes to find the reference point.
 
-![Showing Reference Finder Fold Sequence](/Images/Reference_Finder_Steps.gif)
+![Reference_Finder_Steps](https://github.com/Evelios/origami-editor/assets/12739352/403f67df-ae9b-4124-8f31-de1e94043d3b)
